@@ -1,0 +1,15 @@
+GRID_SIZE = 10
+CELL_SIZE = 60
+WINDOW_SIZE = GRID_SIZE * CELL_SIZE
+
+MAX_STEPS = 150
+
+PLAYER_START = (0, 0)
+GOAL_POS = (9, 9)
+ENEMY_START = (8, 8)
+
+STATE_SIZE = 8
+ACTION_SIZE = 4
+
+MODEL_PATH = "models/dqn_agent.pth"
+REWARD_PLOT = "models/training_curve.png"
